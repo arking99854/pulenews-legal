@@ -1,8 +1,109 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PULENEWS TikTok Publisher — Legal</title>
-<style>:root{color-scheme:dark}body{margin:0;background:#101014;color:#eee;font:16px/1.6 system-ui,sans-serif;min-height:100vh;display:grid;place-items:center}.wrap{max-width:650px;padding:36px 24px}a{color:#75d9f5}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px}.link{background:#1b1b23;border:1px solid #393943;border-radius:12px;padding:16px 20px;text-decoration:none}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0e">
+  <meta name="description" content="PULENEWS — Grand Theft Auto VI news, updates, and commentary.">
+  <title>PULENEWS — GTA VI News & Updates</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0b0e;--panel:#141419;--line:#292930;--muted:#a4a4ad;--white:#f6f6f8;--accent:#ff3158;--cyan:#79e5f4}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .shell{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:950;letter-spacing:.11em;font-size:1.15rem;text-decoration:none}
+    .brand span{color:var(--accent)}
+    .navlinks{display:flex;align-items:center;gap:26px}
+    .navlinks a{font-size:.9rem;color:#c8c8ce;text-decoration:none}
+    .navlinks a:hover,.footer a:hover{color:var(--white)}
+    .hero{padding:104px 0 88px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(255,49,88,.16),transparent 68%);pointer-events:none}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+    .dot{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 14px var(--accent)}
+    h1{font-size:clamp(3.2rem,9vw,7.2rem);line-height:.94;letter-spacing:-.075em;margin:24px 0 24px;font-weight:950;max-width:850px}
+    h1 em{font-style:normal;color:var(--accent)}
+    .intro{max-width:590px;color:#b6b6c0;font-size:1.12rem;line-height:1.8}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 21px;border-radius:7px;text-decoration:none;font-weight:800;font-size:.9rem;transition:transform .18s ease,border-color .18s ease}
+    .button:hover{transform:translateY(-2px)}
+    .primary{background:var(--accent);color:white}
+    .secondary{border:1px solid #41414b;color:#eee;background:#15151b}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#101015}
+    .ticker-inner{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:17px 0;color:#a6a6af;font-size:.72rem;font-weight:800;letter-spacing:.16em}
+    .ticker b{color:#f1f1f3}
+    .section{padding:82px 0}
+    .section-label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:900}
+    h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.055em;line-height:1.05;margin:13px 0 18px}
+    .section-copy{max-width:620px;color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+    .tile{background:linear-gradient(145deg,#17171e,#111115);border:1px solid var(--line);border-radius:12px;padding:25px;min-height:190px}
+    .tile-number{font-size:.72rem;color:var(--cyan);letter-spacing:.14em;font-weight:900}
+    .tile h3{font-size:1.2rem;margin:20px 0 8px}
+    .tile p{font-size:.92rem;color:var(--muted);margin:0}
+    .follow{padding:34px;border:1px solid #39303a;border-radius:14px;background:linear-gradient(110deg,rgba(255,49,88,.12),rgba(121,229,244,.05)),#121217;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .follow h2{font-size:clamp(1.7rem,3vw,2.5rem);margin:8px 0}
+    .follow p{margin:0;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--muted);font-size:.84rem}
+    .footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
+    .footer a{color:#c5c5cc;text-decoration:none}
+    @media(max-width:760px){.hero{padding:78px 0 68px}.grid{grid-template-columns:1fr}.follow{align-items:flex-start;flex-direction:column}.navlinks{gap:14px}.navlinks a{font-size:.8rem}}
+    @media(max-width:440px){.shell{width:min(100% - 30px,1120px)}header{height:68px}.navlinks a:first-child{display:none}.ticker-inner{justify-content:flex-start;gap:12px 20px}}
+  </style>
 </head>
-<body><main class="wrap"><p>PULENEWS</p><h1>TikTok Publisher</h1><p>Legal information for PULENEWS TikTok Publisher.</p><nav class="links"><a class="link" href="./terms.html">Terms of Service</a><a class="link" href="./privacy.html">Privacy Policy</a></nav></main></body></html>
+<body>
+  <header>
+    <div class="shell nav">
+      <a class="brand" href="./index.html" aria-label="PULENEWS home">PULSE<span>NEWS</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="https://www.tiktok.com/@pulenews" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="shell">
+        <div class="eyebrow"><span class="dot"></span> GTA VI NEWS &amp; COMMENTARY</div>
+        <h1>THE LATEST.<br>STRAIGHT TO <em>THE POINT.</em></h1>
+        <p class="intro">PULENEWS covers Grand Theft Auto VI with news, updates, clips, and commentary. No unnecessary noise — just the stories players want to know about.</p>
+        <div class="actions">
+          <a class="button primary" href="https://www.tiktok.com/@pulenews" target="_blank" rel="noopener noreferrer">FOLLOW PULENEWS ↗</a>
+          <a class="button secondary" href="#about">WHAT WE COVER</a>
+        </div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="Coverage topics">
+      <div class="shell ticker-inner"><span><b>GRAND THEFT AUTO VI</b></span><span>ROCKSTAR GAMES</span><span>LEONIDA</span><span>UPDATES &amp; COMMUNITY</span></div>
+    </div>
+    <section class="section" id="about">
+      <div class="shell">
+        <div class="section-label">WHAT IS PULENEWS?</div>
+        <h2>Built around the game.<br>Made for the community.</h2>
+        <p class="section-copy">PULENEWS is an independent GTA VI-focused news and commentary page. Follow along for noteworthy updates, interesting discoveries, and conversations from the community.</p>
+        <div class="grid">
+          <article class="tile"><div class="tile-number">01 / NEWS</div><h3>What’s happening</h3><p>Updates and noteworthy stories surrounding Grand Theft Auto VI and Rockstar Games.</p></article>
+          <article class="tile"><div class="tile-number">02 / CLIPS</div><h3>Watch the details</h3><p>Visual moments, discoveries, and clips worth taking a closer look at.</p></article>
+          <article class="tile"><div class="tile-number">03 / COMMENTARY</div><h3>Let’s talk about it</h3><p>Direct takes and community discussion about the latest GTA VI topics.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="shell follow">
+        <div><div class="section-label">STAY IN THE LOOP</div><h2>Follow the updates.</h2><p>Find PULENEWS on TikTok for the latest videos and commentary.</p></div>
+        <a class="button primary" href="https://www.tiktok.com/@pulenews" target="_blank" rel="noopener noreferrer">@PULENEWS ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer">
+      <div>© 2026 PULENEWS. Independent fan coverage.</div>
+      <nav class="footer-links" aria-label="Legal links"><a href="./terms.html">Terms of Service</a><a href="./privacy.html">Privacy Policy</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
